@@ -14,20 +14,23 @@
 The car should feel responsive and weighty rather than behaving like a frictionless object. Steering response, grip, braking, handbrake rotation and nitro acceleration should be tunable per vehicle.
 
 ### Competitive racing
-A race needs a clear start countdown, ordered checkpoints, lap tracking, position, finish state and results. A player must not be able to skip a checkpoint and still complete a valid lap.
+A race needs a clear start countdown, ordered checkpoints, lap tracking, live positions, finish state and results. A player must not be able to skip a checkpoint and still complete a valid lap.
 
-### Play together offline
-Players on the same Wi-Fi network or phone hotspot should be able to create or join a private room. The host coordinates the race. Internet connectivity must not be required for local race discovery, joining or gameplay.
+### Full-grid private LAN racing
+Private rooms support **2–24 racers**, with a host-selected capacity and a default of 24. This is intended to evoke a full professional circuit-racing grid. Players connect over the same Wi-Fi network or phone hotspot. Internet connectivity must not be required for local room discovery, joining or gameplay. The host is authoritative for race progression and results.
+
+### Multiple camera perspectives
+Players can switch between smooth third-person chase, hood, bumper and cockpit views. A cinematic orbit view is available for garage/showcase use. The chase view is the default mobile-friendly driving view.
 
 ### Phone-friendly quality
-Visual quality must scale with device capability. A stable frame rate, readable controls and low memory pressure are more important than expensive effects on a 4 GB RAM phone.
+Visual quality must scale with device capability. A stable frame rate, readable controls and low memory pressure are more important than expensive effects on a 4 GB RAM phone. A 24-player room is a gameplay capacity target; remote-car detail, effects and network update budgets must be scalable and measured on hardware.
 
 ## Initial gameplay scope
 
 **First playable milestone**
 - One test vehicle with four WheelColliders.
 - One small greybox circuit.
-- Chase camera.
+- Smooth chase camera plus selectable camera controller.
 - Mobile throttle, brake/reverse, steering and handbrake controls.
 - Lap/checkpoint flow and a finish result.
 
@@ -35,7 +38,7 @@ Visual quality must scale with device capability. A stable frame rate, readable 
 - Drift scoring and nitro.
 - Garage and vehicle selection.
 - Multiple polished circuits.
-- LAN room discovery, lobby, synchronization and reconnect handling.
+- LAN room discovery, capacity enforcement, lobby, synchronization and reconnect handling.
 - Cosmetic customization and persistent progression.
 
 ## Driving model
@@ -44,7 +47,7 @@ Use Unity WheelColliders as the first implementation baseline. Tune suspension, 
 
 ## Performance baseline
 
-Initial target: a stable 30 FPS on supported 4 GB RAM Android devices, with optional higher frame rates on stronger devices. Use quality presets, baked lighting where practical, restrained post-processing, texture compression, LODs and pooled effects. Final targets must be confirmed by profiling on actual hardware.
+Initial target: a stable 30 FPS on supported 4 GB RAM Android devices, with optional higher frame rates on stronger devices. Use quality presets, baked lighting where practical, restrained post-processing, texture compression, LODs and pooled effects. Profile multiplayer at 2, 8, 16 and 24 racers; final supported settings must be confirmed by testing on actual hardware.
 
 ## Monetization and accounts
 
