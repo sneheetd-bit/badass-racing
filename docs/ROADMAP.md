@@ -1,32 +1,31 @@
 # Development Roadmap
 
-## M0 — Repository and engineering foundation
-- [x] Create dedicated public repository.
-- [x] Keep work isolated on `dev`.
-- [x] Add initial design brief and Unity gameplay scripts.
-- [x] Add selectable racing camera controller.
-- [x] Add private room capacity rules (2–24 racers).
-- [x] Document LAN architecture and camera setup.
-- [ ] Create and commit the Unity project shell, package manifest and project settings.
-- [ ] Add a test scene and configure a four-wheel vehicle prefab.
+## M0 — Repository and Unity foundation
+- [x] Create dedicated public repository and isolate work on `dev`.
+- [x] Add game design, camera and LAN architecture.
+- [x] Add vehicle, race, camera and touch-input scripts.
+- [x] Add Unity project shell, package manifest and Android player identity.
+- [x] Add a runtime-generated greybox prototype scene, oval track, test car and touch HUD.
+- [ ] Import in Unity 2022.3 LTS and resolve any editor/compiler issues.
+- [ ] Verify scene play mode and tune WheelCollider setup.
 
 ## M1 — First playable driving prototype
-- [ ] Configure a vehicle Rigidbody and four WheelColliders.
-- [ ] Tune acceleration, steering, braking, grip and handbrake drift.
-- [ ] Wire chase, hood, bumper, cockpit and cinematic camera views to the mobile UI.
-- [ ] Build a greybox circuit with ordered checkpoints.
-- [ ] Verify lap counting and race finish flow in Unity Editor.
+- [ ] Verify acceleration, steering, braking, reverse and handbrake drift.
+- [ ] Verify chase, close chase, hood, bumper, cockpit, cinematic and rear-view controls.
+- [ ] Improve track boundaries, checkpoint visuals, HUD feedback and race results.
+- [ ] Add basic audio, vehicle feedback and quality presets.
+- [ ] Confirm a complete lap and finish flow in Unity Editor.
 
 ## M2 — Android prototype
 - [ ] Configure Android build settings and app identity.
-- [ ] Add scalable quality presets and safe defaults for mobile.
+- [ ] Add scalable quality settings for 4 GB RAM devices.
 - [ ] Build and install a development APK.
 - [ ] Profile frame rate, memory, heat and input latency on real devices.
 
 ## M3 — Offline LAN multiplayer
 - [ ] Create/join private rooms over local Wi-Fi/hotspot.
 - [ ] Enforce host-selected room capacity from 2 up to 24 racers.
-- [ ] Add host discovery and lobby readiness.
+- [ ] Add host discovery, room codes and lobby readiness.
 - [ ] Synchronize player inputs and vehicle snapshots with interpolation.
 - [ ] Make the host authoritative for countdown, checkpoints, laps, positions and results.
 - [ ] Handle disconnects, late joins, packet loss and host departure.
@@ -41,11 +40,11 @@
 
 ## M5 — Release readiness
 - [ ] Device compatibility and performance matrix.
-- [ ] Security, privacy and network abuse review.
+- [ ] Security, privacy, network abuse and account review.
 - [ ] Accessibility and control settings.
 - [ ] Store assets, privacy disclosures and release signing.
 - [ ] Final APK/AAB validation and release checklist.
 
 ## Definition of done
 
-A milestone is complete only when its acceptance checks pass and the result is documented. Source code being present in GitHub does not mean the game has been compiled, built or tested.
+A milestone is complete only when its acceptance checks pass. Source code being present in GitHub does not mean the game has been compiled, built or tested.

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 6a7d8f3a5b214e49a8d25f0d6c2a8e11
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  defaultScreenOrientation: 1
+  companyName: Deshmukh and Sons Gaming World
+  productName: Badass Racing
+  applicationIdentifier:
+    Android: com.deshmukhandsons.badassracing
+  bundleVersion: 0.1.0
+  bundleVersionCode: 1
+  AndroidMinSdkVersion: 23
+  AndroidTargetSdkVersion: 0
+  scriptingBackend:
+    Android: 1
+  il2cppCompilerConfiguration:
+    Android: 0
+  managedStrippingLevel:
+    Android: 1
+  activeInputHandler: 0
+  usePlayerLog: 1
+  defaultIsNativeResolution: 1
+  runInBackground: 1
+  resizableWindow: 1
+  AndroidMinifyRelease: 0
+  AndroidMinifyDebug: 0
+  apiCompatibilityLevelPerPlatform: {}
