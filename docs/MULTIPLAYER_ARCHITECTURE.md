@@ -2,11 +2,11 @@
 
 ## Private room size
 
-- A private room supports **2–24 racers**.
-- The host selects the room limit; the default is 24.
-- 24 is a design target inspired by full-grid circuit racing, not a promise that every phone can render 24 high-detail cars at a fixed frame rate.
-- The lobby must display connected racers, selected capacity and remaining slots. Reject joins when full.
-- On lower-end phones, reduce remote-car detail, update frequency and effects before reducing the room limit. Device profiling will determine the supported quality preset.
+- A private room supports **2–24 racers including the host**.
+- The host selects a capacity from 2 to 24; the default and initial target are **24 racers**.
+- This is a full-grid design target inspired by professional circuit racing. Real-world series vary in grid size, and 24-player support is not a claim that every Android phone can render 24 detailed cars at maximum settings.
+- The lobby displays connected racers, selected capacity and remaining slots. The host rejects joins when full.
+- On lower-end phones, reduce remote-car detail, update frequency and effects. Profile actual hardware before declaring 24-player support release-ready.
 
 ## Network model
 
@@ -31,7 +31,7 @@ Email sign-in, cloud saves and global leaderboards are separate optional online 
 ## Acceptance tests
 
 1. Two Android phones connect over a phone hotspot with mobile data disabled.
-2. A private lobby enforces its configured capacity and refuses an extra player.
+2. A private lobby enforces selected capacity and refuses an extra player.
 3. Test 2, 8, 16 and 24 simulated/connected racers while measuring frame time, memory, packet loss and bandwidth.
 4. Host-authoritative checkpoints prevent skipping and invalid lap completion.
 5. Disconnect and host departure produce a defined lobby/race outcome.
