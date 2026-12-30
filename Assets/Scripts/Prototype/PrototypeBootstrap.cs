@@ -67,8 +67,8 @@ namespace BadassRacing.Prototype
                 vertices[i * 2 + 1] = center - normal * (TrackWidth * 0.5f);
                 int next = (i + 1) % TrackSegments;
                 int t = i * 6;
-                triangles[t] = i * 2; triangles[t + 1] = next * 2; triangles[t + 2] = i * 2 + 1;
-                triangles[t + 3] = i * 2 + 1; triangles[t + 4] = next * 2; triangles[t + 5] = next * 2 + 1;
+                triangles[t] = i * 2; triangles[t + 1] = i * 2 + 1; triangles[t + 2] = next * 2;
+                triangles[t + 3] = i * 2 + 1; triangles[t + 4] = next * 2 + 1; triangles[t + 5] = next * 2;
             }
             mesh.vertices = vertices; mesh.triangles = triangles; mesh.RecalculateNormals(); mesh.RecalculateBounds();
             filter.sharedMesh = mesh;
@@ -93,7 +93,7 @@ namespace BadassRacing.Prototype
         private static ArcadeCarController CreateCar()
         {
             GameObject car = new GameObject("Player Car");
-            car.transform.position = new Vector3(TrackRadiusX, 0.85f, 0f);
+            car.transform.position = new Vector3(TrackRadiusX, 0.85f, -4f);
             car.transform.rotation = Quaternion.LookRotation(Vector3.forward);
             Rigidbody body = car.AddComponent<Rigidbody>();
             body.mass = 1300f;
@@ -113,8 +113,8 @@ namespace BadassRacing.Prototype
             Transform[] visuals = new Transform[4];
             Vector3[] positions =
             {
-                new Vector3(-0.88f, -0.12f, 1.28f), new Vector3(0.88f, -0.12f, 1.28f),
-                new Vector3(-0.88f, -0.12f, -1.28f), new Vector3(0.88f, -0.12f, -1.28f)
+                new Vector3(-0.88f, -0.4f, 1.28f), new Vector3(0.88f, -0.4f, 1.28f),
+                new Vector3(-0.88f, -0.4f, -1.28f), new Vector3(0.88f, -0.4f, -1.28f)
             };
             for (int i = 0; i < 4; i++)
             {
