@@ -95,12 +95,8 @@ LightmapSettings:
     m_PVRSkyOcclusionSamples: 64
     m_PVRVirtualOffset: 0.1
     m_PVRVirtualOffsetThreshold: 0.25
-    m_PVRBounces: 2
-    m_PVRSampling: 1
     m_PVRFilteringGaussRadiusDirect: 1
     m_PVRFilteringGaussRadiusIndirect: 5
-    m_PVRFilteringGaussRadiusAO: 2
-    m_PVRFilteringGaussRadiusAO: 2
   m_LightingDataAsset: {fileID: 0}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
@@ -169,3 +165,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b28c18f4f7343b8a2c8f0baf8c3a901, type: 3}
   m_Name:
   m_EditorClassIdentifier:
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1001}
